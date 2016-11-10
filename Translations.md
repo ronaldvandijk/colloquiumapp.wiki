@@ -9,7 +9,7 @@ Omdat je vaak vertalingen tegenkomt die veel gebruikt worden (create,read,update
 ## Dynamische vertalingen
 Soms wil je vertalingen gebruiken met parameters. Hier beneden zie je hoe ik dat heb opgelost voor ThemeController
 
-**lang/en/common.php**
+**file: lang/en/common.php**
 
 ```
 return [
